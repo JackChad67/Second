@@ -1,7 +1,9 @@
+import "./style.css";
+
 function App() {
   return (
    <div>
-    hello world
+      Hello World
    </div>
   );
 }
